@@ -32,4 +32,5 @@ class Bottleneck(nn.Module):
 ```
 
 ![](https://img-blog.csdnimg.cn/fd0f0478141f44d8a2125c868bc87364.png)
+
 ![](https://img-blog.csdnimg.cn/d9c1cd6e83a747b8b9c114e0f8cb3e6e.png#pic_center)
