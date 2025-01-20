@@ -30,4 +30,5 @@ class Bottleneck(nn.Module):
     def forward(self, x):
         return x + self.cv2(self.cv1(x)) if self.add else self.cv2(self.cv1(x))
 ```
+![](https://img-blog.csdnimg.cn/img_convert/d3e7fff535a58b0f77fc0bae1047900e.png)
 ![](https://img-blog.csdnimg.cn/d9c1cd6e83a747b8b9c114e0f8cb3e6e.png#pic_center)
